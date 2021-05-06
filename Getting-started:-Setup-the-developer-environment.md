@@ -16,8 +16,9 @@ XXXXX
 Currently, only builds for the Oculus Quest are supported!
 
 To generate a build manually, open the [build settings](https://docs.unity3d.com/Manual/BuildSettings.html) in Unity 
-1: Switch the platform to Android
-2: Select the following settings:
+
+* 1: Switch the platform to Android
+* 2: Select the following settings:
 Texture Compressions: ASTC
 ETC2 Fallback: 32-Bit
-3: Click “Build”. Choose a folder where the build should be generated. When the build has finished, it will generate an .apk file, which can be used to install the app on an Oculus Quest, or Oculus Quest 2. For detailed installation instructions, [click here](https://github.com/KlimaVR/CurbVR/wiki/Installing-CurbVR-on-your-device)
+* 3: Click “Build”. Choose a folder where the build should be generated. When the build has finished, it will generate an .apk file, which can be used to install the app on an Oculus Quest, or Oculus Quest 2. For detailed installation instructions, [click here](https://github.com/KlimaVR/CurbVR/wiki/Installing-CurbVR-on-your-device)
