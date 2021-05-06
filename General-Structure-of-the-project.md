@@ -20,4 +20,4 @@ The scenarios from Chapter 3 however are very different, as we want to provide a
 
 
 ## Scripts:
-As most scenes are only slightly interactive and most of the content is linear, a lot of our scenes are scripted via Unity Events. These allow us to provide a scripting, which can also be done without programming experience. For more information, take a look at this wiki page
+As most scenes are only slightly interactive and most of the content is linear, a lot of our scenes are scripted via Unity Events. These allow us to provide scripting, without a background in programming. For more information, take a look at [this wiki page](https://github.com/KlimaVR/CurbVR/wiki/Code---Script-structure)
