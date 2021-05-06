@@ -1,5 +1,5 @@
 ### Important notes
-CurbVR is a prototype, and at the moment there is no logistic in place to provide schools with VR googles/supplementary material. If you're interested in bringing CurbVR to schools and work with us, feel free to contact us at: KlimaVR@protonmail.com. At the moment we're only looking for insitutions inside the EU, preferably Germany.
+CurbVR is a prototype, and at the moment there is no logistic in place to provide schools with VR googles/supplementary material. If you're interested in bringing CurbVR to schools and work with us, feel free to contact us at: KlimaVR@protonmail.com. Due to our small team size, we can only work with insitutions inside the EU, preferably Germany.
 
 
 ***
