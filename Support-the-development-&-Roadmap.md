@@ -1,7 +1,7 @@
 ### General:
 
-CurbVR is a prototype that was created with funding from the German Ministry of Education and Research. 
-The funding was limited to a prototype. Our goal is to expand this project and foremost to find partners, who are interested in bringing this app to schools (especially in Germany, but currently limited to the EU).
+CurbVR is a app that was created with funding from the German Ministry of Education and Research. 
+The funding was limited to a prototype stage. Our goal is to expand this project and foremost to find partners, who are interested in bringing this app to schools (especially in Germany, but currently limited to the EU).
 
 **If you or your institution is interested in working with us to distribute this app to schools, please contact us at KlimaVR@protonmail.com!**
 
