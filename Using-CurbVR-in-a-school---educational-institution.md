@@ -14,7 +14,7 @@ To run CurbVR you need a Virtual Reality headset.
 CurbVR currently only runs on the Oculus Quest and Oculus Quest 2 devices. One playthrough of the app takes roughly about 15 minutes. We recommend one device per 10 students, so that each student can play through the app at least once in a two-hour lesson.
 
 #### Install the app
-Detailed information on how to install the app can be found here: 
+Detailed information on how to install the app can be found [here](https://github.com/KlimaVR/CurbVR/wiki/Installing-CurbVR-on-your-device)
 
 #### Create supplementary material
 Currently we unfortunately can't provide supplementary material. If you're interested in working with us to create supplementary material, feel free to contact us at: KlimaVR@protonmail.com.
