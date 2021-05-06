@@ -8,7 +8,7 @@ The first chapter “**Earth**” is contained in the Unity Scene with the same 
 
 #### Chapter 2: Skalenspiel
 
-The second chapter “Skalenspiel” (German for "A Play of Proportions") let's players experience the scale of the human emission of CO².This scene can be found under _Assets/Scenes/SkalenSpiel.unity_ The player starts by exploring their own emissions, and will be scaled up to experience the emissions of a whole country, and even the whole emissions of humanity. After the player has finished, he'll return to chapter one. This is a different scene however, which can be found under _Assets/Scenes/Earth_2_
+The second chapter “Skalenspiel” (German for "A Play of Proportions") let's players experience the scale of the human emission of CO².This scene can be found under _Assets/Scenes/SkalenSpiel.unity_ The player starts by exploring their own emissions, and will be scaled up to experience the emissions of a whole country, and even the whole emissions of humanity. After the player has finished, he'll return to chapter one. This time, it is a different scene though, which can be found under _Assets/Scenes/Earth_2_
 
 #### Chapter 3: Scenarios
 Here players can explore different scenarios on how the climate change will impact the lives of humans all around the globe. The " _Earth_2_ " scene acts as a hub for the different scenarions. Currently, only one scenario, a forest fire, is provided. It is located under _Assets/Scenes/ForestFire.unity_
