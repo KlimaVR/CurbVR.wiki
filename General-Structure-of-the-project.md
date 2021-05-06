@@ -1,6 +1,6 @@
 ## Storytelling/Scenes
 
-The app is currently structured into three different chapters. The chapters are consecutively unlocked by the player. The first chapter also serves as a hub to the other chapters.
+The app is currently structured into three different chapters. The chapters are consecutively unlocked by the player.
 
 #### Chapter 1: Earth
 
