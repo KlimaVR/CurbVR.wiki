@@ -2,7 +2,7 @@
 
 At the moment, only the **Oculus Quest** and **Oculus Quest 2** are supported. If you want to work with us to bring the app to other devices, feel free to contact us at KlimaVR@protonmail.com.
 
-At the moment we can only provide manual installation of the app, but we aim to release the app in the Oculus Lab App Store.
+We can only provide manual installation of the app at the moment, but we aim to release the app in the Oculus Lab App Store.
 
 ***
 
