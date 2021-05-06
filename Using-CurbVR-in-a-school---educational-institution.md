@@ -10,6 +10,7 @@ CurbVR is a prototype, and at the moment there is no logistic in place to provid
 Before working with CurbVR, we recommend you to watch the full playthrough of the app here, to get a good sense of what kind of information this app tries to convey to students.
 
 #### Requisites
+To run CurbVR you need a Virtual Reality headset.
 CurbVR currently only runs on the Oculus Quest and Oculus Quest 2 devices. One playthrough of the app takes roughly about 15 minutes. We recommend one device per 10 students, so that each student can play through the app at least once in a two-hour lesson.
 
 #### Install the app
