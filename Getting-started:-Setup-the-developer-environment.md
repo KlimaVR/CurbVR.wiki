@@ -3,11 +3,11 @@
 
 ### Requirements – Download first:
 
-The latest [Unity 2019.4 LTS](https://unity3d.com/unity/qa/lts-releases?version=2019.4)
+* The latest [Unity 2019.4 LTS](https://unity3d.com/unity/qa/lts-releases?version=2019.4)
 
-[Oculus Integration](https://developer.oculus.com/downloads/package/unity-integration-archive/28.0/)
+* [Oculus Integration](https://developer.oculus.com/downloads/package/unity-integration-archive/28.0/)
 
-**Clone** this repo, or **download it as zip** via the green button on the start page, then unpack it.
+* **Clone** this repo, or **download it as zip** via the green button on the start page, then unpack it.
 
 ### Setup:
 XXXXX
