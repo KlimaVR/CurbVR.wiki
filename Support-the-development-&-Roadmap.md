@@ -7,6 +7,6 @@ The funding was limited to a prototype stage. Our goal is to expand this project
 
 ### Next steps:
 
-* Currently, our app is only in german, and therfore limited to a small audience. Therefore we want to add English language support to the app. If you want to help us translate the app, or you are a voice actor who can help us dub this app into the english language, please contact us at the email adress above!
+* Currently, our app is only in german, and therefore limited to a small audience. We want to add English language support to the app. If you want to help us translate the app, or you are a voice actor who can help us dub this app into the english language, please contact us at the email adress above!
 
 * The app currently only runs on devices of the Oculus Quest family. As Oculus is a subsidary of Facebook, there are privacy concerns around these devices, especially the Quest 2, where you need a Facebook account to even start the headset. Therefore we're looking to extend this project on to other devices such as the Pico or Vive.
