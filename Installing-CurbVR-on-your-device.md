@@ -8,7 +8,7 @@ We can only provide manual installation of the app at the moment, but we aim to 
 
 ### Setup your device to allow installations from unknown sources
 
-Before you can install the app, the Oculus devices must have the developer mode enabled. For further information, click [here](https://developer.oculus.com/documentation/native/android/mobile-device-setup/)
+Before you can install the app, the Oculus device must have the developer mode enabled. For further information, click [here](https://developer.oculus.com/documentation/native/android/mobile-device-setup/)
 
 ### Installing the app on the devices.
 
